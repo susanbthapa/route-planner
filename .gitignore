@@ -1,0 +1,31 @@
+# Dependencies and package-manager caches
+node_modules/
+.npm/
+.pnpm-store/
+
+# Next.js and build output
+.next/
+out/
+dist/
+coverage/
+
+# Local secrets (keep the documented example)
+.env
+.env.*
+!.env.example
+
+# Local tooling and operating-system files
+.DS_Store
+*.log
+.vercel/
+.supabase/
+
+# Private source data and exports
+private/
+data/private/
+imports/
+exports/
+*.numbers
+*.csv
+*.xlsx
+*.xls
