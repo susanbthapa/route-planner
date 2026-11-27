@@ -41,6 +41,18 @@
   behavior; source rows; odometer completeness; and fill status from the export
   and Shortcut. Historical fill status remains unknown until confirmed.
 - Phone OS, OBD adapter and its actual supported signals wait for Phase 2.
+  On 27 November 2026 the owner chose the cheap path: no new logger yet. They
+  own an Mbito scanner (sold as Mercedes-specialised); its live data sits
+  behind the vendor app's paywall. Plan: first test whether a free generic
+  ELM327 app can read the car through it. If the dongle accepts standard or raw
+  diagnostic requests, write our own client for the hardware; do not bypass
+  the vendor app's paywall. If it is locked to its own app, a generic ELM327
+  dongle is the fallback. Mercedes-specific values remain unverified until
+  read from this car.
+- Owner idea (27 November 2026): advice on how to drive inclines matters most
+  in older cars without eco-assist features. Candidate for Phase 4 explainable
+  modelling, needing an elevation source with checked licence and evidence
+  from this car; not a Phase 1A dependency.
 - A traffic key/provider and current commercial/legal evaluation wait for Phase 3.
 
 ## Reconciliation with the supplied brief

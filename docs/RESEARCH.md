@@ -36,6 +36,10 @@ vehicle evidence. Personal usefulness and public value are separate hypotheses.
 
 - Actual `Fuel_Log.numbers` export, Shortcut actions, units/column meanings,
   full/partial history, count and purchase-total reconciliation.
+- Whether the owner's Mbito scanner works with generic ELM327 software or
+  only its own app; Bluetooth type (Classic or BLE) and phone OS (Phase 2).
+- Elevation/gradient data source and licence, and whether this car's logged
+  data shows a measurable incline effect (Phase 4).
 - Phone OS, adapter ownership/model, GLC-supported signals, trip-display mode
   and units, and one real export/sample journey (Phase 2).
 - Current traffic-provider coverage, future departure/live semantics,
